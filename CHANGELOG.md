@@ -1,3 +1,10 @@
+# Changelog
+
+## Unreleased
+
+* Ensure Ruby 4.1 compatibility
+* Require Ruby >= 3.3;
+
 *3.0.0 (September 30, 2026)*
 
 Maintenance status:
